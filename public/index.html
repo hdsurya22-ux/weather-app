@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>NimbusScope Live Weather</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&family=Space+Grotesk:wght@600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <main class="page">
+      <section class="weather-card glass">
+        <p class="eyebrow">Live Auto Location Weather</p>
+        <h1>Current Report</h1>
+
+        <form id="searchForm" class="search-row">
+          <input id="searchInput" type="text" placeholder="Search city or place (e.g., London)" />
+          <button type="submit" class="btn">Search</button>
+          <button id="liveBtn" type="button" class="btn btn-ghost">Use Live Location</button>
+        </form>
+
+        <div class="status-row">
+          <span id="locationStatus" class="status-pill">Location: Requesting...</span>
+          <span id="updatedAt" class="status-pill">Updated: --</span>
+        </div>
+
+        <div id="errorBox" class="error-box hidden"></div>
+
+        <div class="hero">
+          <div id="weatherSymbol" class="symbol" aria-label="weather symbol">--</div>
+          <div>
+            <p id="temperature" class="temperature">--</p>
+            <p id="condition" class="condition">Loading current weather...</p>
+          </div>
+        </div>
+
+        <div class="location-box">
+          <p id="locationName" class="location-name">Detecting your location...</p>
+          <p id="locationMeta" class="location-meta">--</p>
+        </div>
+
+        <div class="metrics">
+          <article class="metric glass-soft">
+            <p class="label">Feels Like</p>
+            <p id="feelsLike" class="value">--</p>
+          </article>
+          <article class="metric glass-soft">
+            <p class="label">Humidity</p>
+            <p id="humidity" class="value">--</p>
+          </article>
+          <article class="metric glass-soft">
+            <p class="label">Wind</p>
+            <p id="wind" class="value">--</p>
+          </article>
+          <article class="metric glass-soft">
+            <p class="label">Precipitation</p>
+            <p id="precip" class="value">--</p>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <script src="./app.js"></script>
+  </body>
+  </html>

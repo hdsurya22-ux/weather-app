@@ -1,0 +1,15 @@
+{
+  "name": "weatherstack-saas-app",
+  "version": "1.0.0",
+  "description": "Glassmorphism Weatherstack SaaS app with current, historical, forecast, marine and locations modules.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2"
+  }
+}
